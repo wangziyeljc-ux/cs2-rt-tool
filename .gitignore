@@ -1,0 +1,20 @@
+# Personal gameplay telemetry & local CS2 config (never commit personal data)
+data/*
+!data/.gitkeep
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local SDKs, downloaded caches, embedded runtime, and packaged release artifacts
+# (Pre-built zero-dependency portable package is published via GitHub Releases)
+plugin/.dotnet/
+plugin/.downloads/
+plugin/bundle/
+plugin/dotnet-install.ps1
+plugin/StrafeTelemetry/bin/
+plugin/StrafeTelemetry/obj/
+runtime/
+release/
+*.zip
+*.exe
